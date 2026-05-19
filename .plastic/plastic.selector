@@ -1,0 +1,4 @@
+repository "FP Shooter/FP Shooter@13469754925666@cloud"
+  path "/"
+    br "/main"
+    co "/main"
